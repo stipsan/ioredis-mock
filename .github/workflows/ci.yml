@@ -55,7 +55,15 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
       - run: npm install
-      - run: npx ls-engines
+      - name: ls-engines
+        shell: bash
+        run: |
+          # semver never matches a prerelease against `engines`, so `current` fails the check while it resolves to one
+          if [[ "$(node -p process.version)" == *-* ]]; then
+            npx ls-engines --no-current
+          else
+            npx ls-engines
+          fi
       - name: build:lib, test:integration
         run: |
           npm run build:lib
