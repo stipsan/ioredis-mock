@@ -12,11 +12,11 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "redis_git_dirty:1
 ",
-  "redis_build_id:b793b67ab490064b
+  "redis_build_id:fcae35583392417f
 ",
   "redis_mode:standalone
 ",
-  "os:Linux 6.11.0-1018-azure x86_64
+  "os:Linux 7.0.0-1020-azure x86_64
 ",
   "arch_bits:64
 ",
@@ -32,13 +32,13 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "process_supervised:no
 ",
-  "run_id:556514a650f1caea3bd6d85cfe9e7ebb8420d8f8
+  "run_id:7f6de53f894f99120deee5301b1e4a445993a831
 ",
   "tcp_port:6379
 ",
-  "server_time_usec:1758901048395474
+  "server_time_usec:1796044502694369
 ",
-  "uptime_in_seconds:78
+  "uptime_in_seconds:76
 ",
   "uptime_in_days:0
 ",
@@ -46,7 +46,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "configured_hz:10
 ",
-  "lru_clock:14070584
+  "lru_clock:882390
 ",
   "executable:/tmp/redis-server
 ",
@@ -90,41 +90,41 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "# Memory
 ",
-  "used_memory:4303544
+  "used_memory:4353408
 ",
-  "used_memory_human:4.10M
+  "used_memory_human:4.15M
 ",
-  "used_memory_rss:27099136
+  "used_memory_rss:23392256
 ",
-  "used_memory_rss_human:25.84M
+  "used_memory_rss_human:22.31M
 ",
-  "used_memory_peak:4372592
+  "used_memory_peak:4403728
 ",
-  "used_memory_peak_human:4.17M
+  "used_memory_peak_human:4.20M
 ",
-  "used_memory_peak_time:1758901048
+  "used_memory_peak_time:1796044502
 ",
-  "used_memory_peak_perc:98.42%
+  "used_memory_peak_perc:98.86%
 ",
   "used_memory_overhead:1041952
 ",
   "used_memory_startup:964480
 ",
-  "used_memory_dataset:3261592
+  "used_memory_dataset:3311456
 ",
-  "used_memory_dataset_perc:97.68%
+  "used_memory_dataset_perc:97.71%
 ",
-  "allocator_allocated:5010048
+  "allocator_allocated:5075440
 ",
-  "allocator_active:5423104
+  "allocator_active:5472256
 ",
-  "allocator_resident:8687616
+  "allocator_resident:8736768
 ",
   "allocator_muzzy:0
 ",
-  "total_system_memory:16772579328
+  "total_system_memory:16759431168
 ",
-  "total_system_memory_human:15.62G
+  "total_system_memory_human:15.61G
 ",
   "used_memory_lua:41984
 ",
@@ -160,19 +160,19 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "allocator_frag_ratio:1.07
 ",
-  "allocator_frag_bytes:320864
+  "allocator_frag_bytes:304624
 ",
   "allocator_rss_ratio:1.60
 ",
   "allocator_rss_bytes:3264512
 ",
-  "rss_overhead_ratio:3.12
+  "rss_overhead_ratio:2.68
 ",
-  "rss_overhead_bytes:18411520
+  "rss_overhead_bytes:14655488
 ",
-  "mem_fragmentation_ratio:6.33
+  "mem_fragmentation_ratio:5.40
 ",
-  "mem_fragmentation_bytes:22815192
+  "mem_fragmentation_bytes:19058480
 ",
   "mem_not_counted_for_evict:0
 ",
@@ -198,7 +198,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "lazyfree_pending_objects:0
 ",
-  "lazyfreed_objects:473
+  "lazyfreed_objects:483
 ",
   "
 ",
@@ -224,7 +224,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "rdb_bgsave_in_progress:0
 ",
-  "rdb_last_save_time:1758901048
+  "rdb_last_save_time:1796044502
 ",
   "rdb_last_bgsave_status:ok
 ",
@@ -234,7 +234,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "rdb_saves:3
 ",
-  "rdb_last_cow_size:385024
+  "rdb_last_cow_size:475136
 ",
   "rdb_last_load_keys_expired:0
 ",
@@ -258,7 +258,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "aof_last_write_status:ok
 ",
-  "aof_last_cow_size:487424
+  "aof_last_cow_size:372736
 ",
   "module_fork_in_progress:0
 ",
@@ -268,29 +268,29 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "# Threads
 ",
-  "io_thread_0:clients=1,reads=5705,writes=4392
+  "io_thread_0:clients=1,reads=6029,writes=4969
 ",
   "
 ",
   "# Stats
 ",
-  "total_connections_received:1036
+  "total_connections_received:1061
 ",
-  "total_commands_processed:5137
+  "total_commands_processed:6370
 ",
-  "instantaneous_ops_per_sec:269
+  "instantaneous_ops_per_sec:339
 ",
-  "total_net_input_bytes:196570
+  "total_net_input_bytes:226196
 ",
-  "total_net_output_bytes:6632358
+  "total_net_output_bytes:7512158
 ",
   "total_net_repl_input_bytes:0
 ",
   "total_net_repl_output_bytes:0
 ",
-  "instantaneous_input_kbps:9.38
+  "instantaneous_input_kbps:11.10
 ",
-  "instantaneous_output_kbps:393.60
+  "instantaneous_output_kbps:436.35
 ",
   "instantaneous_input_repl_kbps:0.00
 ",
@@ -308,7 +308,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "expired_keys:17
 ",
-  "expired_stale_perc:3.10
+  "expired_stale_perc:4.66
 ",
   "expired_time_cap_reached_count:0
 ",
@@ -324,9 +324,9 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "current_eviction_exceeded_time:0
 ",
-  "keyspace_hits:436
+  "keyspace_hits:452
 ",
-  "keyspace_misses:162
+  "keyspace_misses:170
 ",
   "pubsub_channels:0
 ",
@@ -334,7 +334,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "pubsubshard_channels:0
 ",
-  "latest_fork_usec:429
+  "latest_fork_usec:591
 ",
   "total_forks:2
 ",
@@ -362,13 +362,13 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "unexpected_error_replies:0
 ",
-  "total_error_replies:110
+  "total_error_replies:92
 ",
   "dump_payload_sanitizations:0
 ",
-  "total_reads_processed:5705
+  "total_reads_processed:6029
 ",
-  "total_writes_processed:4392
+  "total_writes_processed:4969
 ",
   "io_threaded_reads_processed:0
 ",
@@ -386,15 +386,15 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "reply_buffer_expands:0
 ",
-  "eventloop_cycles:7395
+  "eventloop_cycles:7811
 ",
-  "eventloop_duration_sum:964245
+  "eventloop_duration_sum:1113162
 ",
-  "eventloop_duration_cmd_sum:651704
+  "eventloop_duration_cmd_sum:705356
 ",
-  "instantaneous_eventloop_cycles_per_sec:408
+  "instantaneous_eventloop_cycles_per_sec:431
 ",
-  "instantaneous_eventloop_duration_usec:218
+  "instantaneous_eventloop_duration_usec:252
 ",
   "acl_access_denied_auth:0
 ",
@@ -414,7 +414,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "master_failover_state:no-failover
 ",
-  "master_replid:bd22f6d1bed9fdce04031c891ad5e29e55ceb3db
+  "master_replid:21fa8ac8e1ac03d344850d42eaa142165855b99d
 ",
   "master_replid2:0000000000000000000000000000000000000000
 ",
@@ -434,29 +434,29 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "# CPU
 ",
-  "used_cpu_sys:0.585126
+  "used_cpu_sys:0.792655
 ",
-  "used_cpu_user:0.451766
+  "used_cpu_user:0.545712
 ",
-  "used_cpu_sys_children:0.013692
+  "used_cpu_sys_children:0.018135
 ",
-  "used_cpu_user_children:0.008200
+  "used_cpu_user_children:0.005863
 ",
-  "used_cpu_sys_main_thread:0.542288
+  "used_cpu_sys_main_thread:0.753300
 ",
-  "used_cpu_user_main_thread:0.392513
+  "used_cpu_user_main_thread:0.474414
 ",
   "
 ",
   "# Modules
 ",
-  "module:name=search,ver=80201,api=1,filters=0,usedby=[],using=[ReJSON],options=[handle-io-errors]
-",
-  "module:name=vectorset,ver=1,api=1,filters=0,usedby=[],using=[],options=[handle-io-errors|handle-repl-async-load]
-",
   "module:name=timeseries,ver=80200,api=1,filters=0,usedby=[],using=[],options=[handle-io-errors]
 ",
   "module:name=bf,ver=80200,api=1,filters=0,usedby=[],using=[],options=[]
+",
+  "module:name=search,ver=80201,api=1,filters=0,usedby=[],using=[ReJSON],options=[handle-io-errors]
+",
+  "module:name=vectorset,ver=1,api=1,filters=0,usedby=[],using=[],options=[handle-io-errors|handle-repl-async-load]
 ",
   "module:name=ReJSON,ver=80200,api=1,filters=0,usedby=[search],using=[],options=[handle-io-errors]
 ",
@@ -464,7 +464,7 @@ exports[`info should return enough info to be useful 1`] = `
 ",
   "# Errorstats
 ",
-  "errorstat_ERR:count=89
+  "errorstat_ERR:count=71
 ",
   "errorstat_NOSCRIPT:count=2
 ",
@@ -505,11 +505,11 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "redis_git_dirty:1
 ",
-  "redis_build_id:b793b67ab490064b
+  "redis_build_id:fcae35583392417f
 ",
   "redis_mode:standalone
 ",
-  "os:Linux 6.11.0-1018-azure x86_64
+  "os:Linux 7.0.0-1020-azure x86_64
 ",
   "arch_bits:64
 ",
@@ -525,13 +525,13 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "process_supervised:no
 ",
-  "run_id:556514a650f1caea3bd6d85cfe9e7ebb8420d8f8
+  "run_id:7f6de53f894f99120deee5301b1e4a445993a831
 ",
   "tcp_port:6379
 ",
-  "server_time_usec:1758901048395474
+  "server_time_usec:1796044502694369
 ",
-  "uptime_in_seconds:78
+  "uptime_in_seconds:76
 ",
   "uptime_in_days:0
 ",
@@ -539,7 +539,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "configured_hz:10
 ",
-  "lru_clock:14070584
+  "lru_clock:882390
 ",
   "executable:/tmp/redis-server
 ",
@@ -583,41 +583,41 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "# Memory
 ",
-  "used_memory:4303544
+  "used_memory:4353408
 ",
-  "used_memory_human:4.10M
+  "used_memory_human:4.15M
 ",
-  "used_memory_rss:27099136
+  "used_memory_rss:23392256
 ",
-  "used_memory_rss_human:25.84M
+  "used_memory_rss_human:22.31M
 ",
-  "used_memory_peak:4372592
+  "used_memory_peak:4403728
 ",
-  "used_memory_peak_human:4.17M
+  "used_memory_peak_human:4.20M
 ",
-  "used_memory_peak_time:1758901048
+  "used_memory_peak_time:1796044502
 ",
-  "used_memory_peak_perc:98.42%
+  "used_memory_peak_perc:98.86%
 ",
   "used_memory_overhead:1041952
 ",
   "used_memory_startup:964480
 ",
-  "used_memory_dataset:3261592
+  "used_memory_dataset:3311456
 ",
-  "used_memory_dataset_perc:97.68%
+  "used_memory_dataset_perc:97.71%
 ",
-  "allocator_allocated:5010048
+  "allocator_allocated:5075440
 ",
-  "allocator_active:5423104
+  "allocator_active:5472256
 ",
-  "allocator_resident:8687616
+  "allocator_resident:8736768
 ",
   "allocator_muzzy:0
 ",
-  "total_system_memory:16772579328
+  "total_system_memory:16759431168
 ",
-  "total_system_memory_human:15.62G
+  "total_system_memory_human:15.61G
 ",
   "used_memory_lua:41984
 ",
@@ -653,19 +653,19 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "allocator_frag_ratio:1.07
 ",
-  "allocator_frag_bytes:320864
+  "allocator_frag_bytes:304624
 ",
   "allocator_rss_ratio:1.60
 ",
   "allocator_rss_bytes:3264512
 ",
-  "rss_overhead_ratio:3.12
+  "rss_overhead_ratio:2.68
 ",
-  "rss_overhead_bytes:18411520
+  "rss_overhead_bytes:14655488
 ",
-  "mem_fragmentation_ratio:6.33
+  "mem_fragmentation_ratio:5.40
 ",
-  "mem_fragmentation_bytes:22815192
+  "mem_fragmentation_bytes:19058480
 ",
   "mem_not_counted_for_evict:0
 ",
@@ -691,7 +691,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "lazyfree_pending_objects:0
 ",
-  "lazyfreed_objects:473
+  "lazyfreed_objects:483
 ",
   "
 ",
@@ -717,7 +717,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "rdb_bgsave_in_progress:0
 ",
-  "rdb_last_save_time:1758901048
+  "rdb_last_save_time:1796044502
 ",
   "rdb_last_bgsave_status:ok
 ",
@@ -727,7 +727,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "rdb_saves:3
 ",
-  "rdb_last_cow_size:385024
+  "rdb_last_cow_size:475136
 ",
   "rdb_last_load_keys_expired:0
 ",
@@ -751,7 +751,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "aof_last_write_status:ok
 ",
-  "aof_last_cow_size:487424
+  "aof_last_cow_size:372736
 ",
   "module_fork_in_progress:0
 ",
@@ -761,29 +761,29 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "# Threads
 ",
-  "io_thread_0:clients=1,reads=5705,writes=4392
+  "io_thread_0:clients=1,reads=6029,writes=4969
 ",
   "
 ",
   "# Stats
 ",
-  "total_connections_received:1036
+  "total_connections_received:1061
 ",
-  "total_commands_processed:5137
+  "total_commands_processed:6370
 ",
-  "instantaneous_ops_per_sec:269
+  "instantaneous_ops_per_sec:339
 ",
-  "total_net_input_bytes:196570
+  "total_net_input_bytes:226196
 ",
-  "total_net_output_bytes:6632358
+  "total_net_output_bytes:7512158
 ",
   "total_net_repl_input_bytes:0
 ",
   "total_net_repl_output_bytes:0
 ",
-  "instantaneous_input_kbps:9.38
+  "instantaneous_input_kbps:11.10
 ",
-  "instantaneous_output_kbps:393.60
+  "instantaneous_output_kbps:436.35
 ",
   "instantaneous_input_repl_kbps:0.00
 ",
@@ -801,7 +801,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "expired_keys:17
 ",
-  "expired_stale_perc:3.10
+  "expired_stale_perc:4.66
 ",
   "expired_time_cap_reached_count:0
 ",
@@ -817,9 +817,9 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "current_eviction_exceeded_time:0
 ",
-  "keyspace_hits:436
+  "keyspace_hits:452
 ",
-  "keyspace_misses:162
+  "keyspace_misses:170
 ",
   "pubsub_channels:0
 ",
@@ -827,7 +827,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "pubsubshard_channels:0
 ",
-  "latest_fork_usec:429
+  "latest_fork_usec:591
 ",
   "total_forks:2
 ",
@@ -855,13 +855,13 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "unexpected_error_replies:0
 ",
-  "total_error_replies:110
+  "total_error_replies:92
 ",
   "dump_payload_sanitizations:0
 ",
-  "total_reads_processed:5705
+  "total_reads_processed:6029
 ",
-  "total_writes_processed:4392
+  "total_writes_processed:4969
 ",
   "io_threaded_reads_processed:0
 ",
@@ -879,15 +879,15 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "reply_buffer_expands:0
 ",
-  "eventloop_cycles:7395
+  "eventloop_cycles:7811
 ",
-  "eventloop_duration_sum:964245
+  "eventloop_duration_sum:1113162
 ",
-  "eventloop_duration_cmd_sum:651704
+  "eventloop_duration_cmd_sum:705356
 ",
-  "instantaneous_eventloop_cycles_per_sec:408
+  "instantaneous_eventloop_cycles_per_sec:431
 ",
-  "instantaneous_eventloop_duration_usec:218
+  "instantaneous_eventloop_duration_usec:252
 ",
   "acl_access_denied_auth:0
 ",
@@ -907,7 +907,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "master_failover_state:no-failover
 ",
-  "master_replid:bd22f6d1bed9fdce04031c891ad5e29e55ceb3db
+  "master_replid:21fa8ac8e1ac03d344850d42eaa142165855b99d
 ",
   "master_replid2:0000000000000000000000000000000000000000
 ",
@@ -927,29 +927,29 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "# CPU
 ",
-  "used_cpu_sys:0.585126
+  "used_cpu_sys:0.792655
 ",
-  "used_cpu_user:0.451766
+  "used_cpu_user:0.545712
 ",
-  "used_cpu_sys_children:0.013692
+  "used_cpu_sys_children:0.018135
 ",
-  "used_cpu_user_children:0.008200
+  "used_cpu_user_children:0.005863
 ",
-  "used_cpu_sys_main_thread:0.542288
+  "used_cpu_sys_main_thread:0.753300
 ",
-  "used_cpu_user_main_thread:0.392513
+  "used_cpu_user_main_thread:0.474414
 ",
   "
 ",
   "# Modules
 ",
-  "module:name=search,ver=80201,api=1,filters=0,usedby=[],using=[ReJSON],options=[handle-io-errors]
-",
-  "module:name=vectorset,ver=1,api=1,filters=0,usedby=[],using=[],options=[handle-io-errors|handle-repl-async-load]
-",
   "module:name=timeseries,ver=80200,api=1,filters=0,usedby=[],using=[],options=[handle-io-errors]
 ",
   "module:name=bf,ver=80200,api=1,filters=0,usedby=[],using=[],options=[]
+",
+  "module:name=search,ver=80201,api=1,filters=0,usedby=[],using=[ReJSON],options=[handle-io-errors]
+",
+  "module:name=vectorset,ver=1,api=1,filters=0,usedby=[],using=[],options=[handle-io-errors|handle-repl-async-load]
 ",
   "module:name=ReJSON,ver=80200,api=1,filters=0,usedby=[search],using=[],options=[handle-io-errors]
 ",
@@ -957,7 +957,7 @@ exports[`infoBuffer should return enough info to be useful 1`] = `
 ",
   "# Errorstats
 ",
-  "errorstat_ERR:count=89
+  "errorstat_ERR:count=71
 ",
   "errorstat_NOSCRIPT:count=2
 ",
