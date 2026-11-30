@@ -1,5 +1,15 @@
 # ioredis-mock
 
+## 9.0.0
+
+### Major Changes
+
+- [#1500](https://github.com/stipsan/ioredis-mock/pull/1500) [`401fdd2`](https://github.com/stipsan/ioredis-mock/commit/401fdd2997f6e31ba159300d8508d774d99ae864) Thanks [@kibertoad](https://github.com/kibertoad)! - Add support for `ioredis@v6` (#1499)
+
+  The `ioredis` peer dependency range is widened to `^5 || ^6`, and the test suite now runs against ioredis v6. Reply transformers are invoked with the RESP2/legacy context that ioredis v6 expects, while remaining compatible with v5.
+
+  BREAKING CHANGE: Node.js 20 or newer is now required, matching `ioredis@v6`. If you're on an older Node.js version, stay on `ioredis-mock@v8` with `ioredis@v5`.
+
 ## 8.13.1
 
 ### Patch Changes
