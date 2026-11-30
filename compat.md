@@ -1,4 +1,4 @@
-## Supported commands ![Commands Coverage: 68%](https://img.shields.io/badge/coverage-68%25-orange.svg)
+## Supported commands ![Commands Coverage: 64%](https://img.shields.io/badge/coverage-64%25-orange.svg)
 
 > PRs welcome :heart:
 
@@ -67,20 +67,30 @@
 | [hdel]                      | :white_check_mark: | :white_check_mark: |
 | [hexists]                   | :white_check_mark: | :white_check_mark: |
 | [hexpire]                   | :white_check_mark: |        :x:         |
+| [hexpireat]                 | :white_check_mark: |        :x:         |
+| [hexpiretime]               | :white_check_mark: |        :x:         |
 | [hget]                      | :white_check_mark: | :white_check_mark: |
 | [hgetall]                   | :white_check_mark: | :white_check_mark: |
+| [hgetdel]                   | :white_check_mark: |        :x:         |
+| [hgetex]                    | :white_check_mark: |        :x:         |
 | [hincrby]                   | :white_check_mark: | :white_check_mark: |
 | [hincrbyfloat]              | :white_check_mark: | :white_check_mark: |
 | [hkeys]                     | :white_check_mark: | :white_check_mark: |
 | [hlen]                      | :white_check_mark: | :white_check_mark: |
 | [hmget]                     | :white_check_mark: | :white_check_mark: |
 | [hmset]                     | :white_check_mark: | :white_check_mark: |
+| [hpersist]                  | :white_check_mark: |        :x:         |
 | [hpexpire]                  | :white_check_mark: |        :x:         |
+| [hpexpireat]                | :white_check_mark: |        :x:         |
+| [hpexpiretime]              | :white_check_mark: |        :x:         |
+| [hpttl]                     | :white_check_mark: |        :x:         |
 | [hrandfield]                | :white_check_mark: | :white_check_mark: |
 | [hscan]                     | :white_check_mark: | :white_check_mark: |
 | [hset]                      | :white_check_mark: | :white_check_mark: |
+| [hsetex]                    | :white_check_mark: |        :x:         |
 | [hsetnx]                    | :white_check_mark: | :white_check_mark: |
 | [hstrlen]                   | :white_check_mark: | :white_check_mark: |
+| [httl]                      | :white_check_mark: |        :x:         |
 | [hvals]                     | :white_check_mark: | :white_check_mark: |
 | [incr]                      | :white_check_mark: | :white_check_mark: |
 | [incrby]                    | :white_check_mark: | :white_check_mark: |
@@ -184,8 +194,10 @@
 | [unsubscribe]               | :white_check_mark: | :white_check_mark: |
 | [unwatch]                   | :white_check_mark: | :white_check_mark: |
 | [wait]                      | :white_check_mark: |        :x:         |
+| [waitaof]                   | :white_check_mark: |        :x:         |
 | [watch]                     | :white_check_mark: | :white_check_mark: |
 | [xack]                      | :white_check_mark: |        :x:         |
+| [xackdel]                   | :white_check_mark: |        :x:         |
 | [xadd]                      | :white_check_mark: | :white_check_mark: |
 | [xautoclaim]                | :white_check_mark: |        :x:         |
 | [xclaim]                    | :white_check_mark: |        :x:         |
@@ -305,16 +317,6 @@
 | [FT.SYNDUMP]                |        :x:         |        :x:         |
 | [FT.SYNUPDATE]              |        :x:         |        :x:         |
 | [FT.TAGVALS]                |        :x:         |        :x:         |
-| [hexpireat]                 |        :x:         |        :x:         |
-| [hexpiretime]               |        :x:         |        :x:         |
-| [hgetdel]                   |        :x:         |        :x:         |
-| [hgetex]                    |        :x:         |        :x:         |
-| [hpersist]                  |        :x:         |        :x:         |
-| [hpexpireat]                |        :x:         |        :x:         |
-| [hpexpiretime]              |        :x:         |        :x:         |
-| [hpttl]                     |        :x:         |        :x:         |
-| [hsetex]                    |        :x:         |        :x:         |
-| [httl]                      |        :x:         |        :x:         |
 | [json.arrappend]            |        :x:         |        :x:         |
 | [json.arrindex]             |        :x:         |        :x:         |
 | [json.arrinsert]            |        :x:         |        :x:         |
@@ -395,8 +397,6 @@
 | [VREM]                      |        :x:         |        :x:         |
 | [VSETATTR]                  |        :x:         |        :x:         |
 | [VSIM]                      |        :x:         |        :x:         |
-| [waitaof]                   |        :x:         |        :x:         |
-| [xackdel]                   |        :x:         |        :x:         |
 
 ## Commands that won't be implemented
 
@@ -479,20 +479,30 @@
 [hdel]: http://redis.io/commands/HDEL
 [hexists]: http://redis.io/commands/HEXISTS
 [hexpire]: http://redis.io/commands/HEXPIRE
+[hexpireat]: http://redis.io/commands/HEXPIREAT
+[hexpiretime]: http://redis.io/commands/HEXPIRETIME
 [hget]: http://redis.io/commands/HGET
 [hgetall]: http://redis.io/commands/HGETALL
+[hgetdel]: http://redis.io/commands/HGETDEL
+[hgetex]: http://redis.io/commands/HGETEX
 [hincrby]: http://redis.io/commands/HINCRBY
 [hincrbyfloat]: http://redis.io/commands/HINCRBYFLOAT
 [hkeys]: http://redis.io/commands/HKEYS
 [hlen]: http://redis.io/commands/HLEN
 [hmget]: http://redis.io/commands/HMGET
 [hmset]: http://redis.io/commands/HMSET
+[hpersist]: http://redis.io/commands/HPERSIST
 [hpexpire]: http://redis.io/commands/HPEXPIRE
+[hpexpireat]: http://redis.io/commands/HPEXPIREAT
+[hpexpiretime]: http://redis.io/commands/HPEXPIRETIME
+[hpttl]: http://redis.io/commands/HPTTL
 [hrandfield]: http://redis.io/commands/HRANDFIELD
 [hscan]: http://redis.io/commands/HSCAN
 [hset]: http://redis.io/commands/HSET
+[hsetex]: http://redis.io/commands/HSETEX
 [hsetnx]: http://redis.io/commands/HSETNX
 [hstrlen]: http://redis.io/commands/HSTRLEN
+[httl]: http://redis.io/commands/HTTL
 [hvals]: http://redis.io/commands/HVALS
 [incr]: http://redis.io/commands/INCR
 [incrby]: http://redis.io/commands/INCRBY
@@ -596,8 +606,10 @@
 [unsubscribe]: http://redis.io/commands/UNSUBSCRIBE
 [unwatch]: http://redis.io/commands/UNWATCH
 [wait]: http://redis.io/commands/WAIT
+[waitaof]: http://redis.io/commands/WAITAOF
 [watch]: http://redis.io/commands/WATCH
 [xack]: http://redis.io/commands/XACK
+[xackdel]: http://redis.io/commands/XACKDEL
 [xadd]: http://redis.io/commands/XADD
 [xautoclaim]: http://redis.io/commands/XAUTOCLAIM
 [xclaim]: http://redis.io/commands/XCLAIM
@@ -717,16 +729,6 @@
 [FT.SYNDUMP]: http://redis.io/commands/FT.SYNDUMP
 [FT.SYNUPDATE]: http://redis.io/commands/FT.SYNUPDATE
 [FT.TAGVALS]: http://redis.io/commands/FT.TAGVALS
-[hexpireat]: http://redis.io/commands/HEXPIREAT
-[hexpiretime]: http://redis.io/commands/HEXPIRETIME
-[hgetdel]: http://redis.io/commands/HGETDEL
-[hgetex]: http://redis.io/commands/HGETEX
-[hpersist]: http://redis.io/commands/HPERSIST
-[hpexpireat]: http://redis.io/commands/HPEXPIREAT
-[hpexpiretime]: http://redis.io/commands/HPEXPIRETIME
-[hpttl]: http://redis.io/commands/HPTTL
-[hsetex]: http://redis.io/commands/HSETEX
-[httl]: http://redis.io/commands/HTTL
 [json.arrappend]: http://redis.io/commands/JSON.ARRAPPEND
 [json.arrindex]: http://redis.io/commands/JSON.ARRINDEX
 [json.arrinsert]: http://redis.io/commands/JSON.ARRINSERT
@@ -807,8 +809,6 @@
 [VREM]: http://redis.io/commands/VREM
 [VSETATTR]: http://redis.io/commands/VSETATTR
 [VSIM]: http://redis.io/commands/VSIM
-[waitaof]: http://redis.io/commands/WAITAOF
-[xackdel]: http://redis.io/commands/XACKDEL
 [debug]: http://redis.io/commands/DEBUG
 [dump]: http://redis.io/commands/DUMP
 [hello]: http://redis.io/commands/HELLO
