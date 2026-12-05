@@ -19,7 +19,11 @@ export function zpopmax(key, count = 1) {
   ordered.forEach(it => {
     map.delete(it.value)
   })
-  this.data.set(key, map)
+  if (map.size === 0) {
+    this.data.delete(key)
+  } else {
+    this.data.set(key, map)
+  }
 
   return ordered.flatMap(it => [it.value, it.score])
 }
