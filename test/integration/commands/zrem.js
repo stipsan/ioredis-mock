@@ -57,4 +57,14 @@ runTwinSuite('zrem', command => {
       }
     )
   })
+
+  it('should delete the key once the sorted set is empty', async () => {
+    const redis = new Redis()
+    await redis.zadd('emptied', 1, 'a', 2, 'b')
+    await redis[command]('emptied', 'a')
+    expect(await redis.exists('emptied')).toBe(1)
+    await redis[command]('emptied', 'b')
+    expect(await redis.exists('emptied')).toBe(0)
+    redis.disconnect()
+  })
 })
