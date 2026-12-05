@@ -68,11 +68,7 @@ describe('zremrangebyscore', () => {
       .zremrangebyscore('foo', '-inf', '+inf')
       .then(res => expect(res).toEqual(5))
       .then(() => {
-        expect(redis.data.get('foo').has('first')).toBe(false)
-        expect(redis.data.get('foo').has('second')).toBe(false)
-        expect(redis.data.get('foo').has('third')).toBe(false)
-        expect(redis.data.get('foo').has('fourth')).toBe(false)
-        expect(redis.data.get('foo').has('fifth')).toBe(false)
+        expect(redis.data.has('foo')).toBe(false)
       })
   })
 
@@ -111,5 +107,13 @@ describe('zremrangebyscore', () => {
           'WRONGTYPE Operation against a key holding the wrong kind of value'
         )
       )
+  })
+
+  it('should delete the key once the sorted set is empty', async () => {
+    await redis.zadd('emptied', 1, 'a', 2, 'b')
+    await redis.zremrangebyscore('emptied', 1, 1)
+    expect(await redis.exists('emptied')).toBe(1)
+    await redis.zremrangebyscore('emptied', '-inf', '+inf')
+    expect(await redis.exists('emptied')).toBe(0)
   })
 })

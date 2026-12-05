@@ -51,4 +51,12 @@ describe('zpopmax', () => {
       expect(redis.data.get('foo').has('third')).toBe(true)
     })
   })
+
+  it('should delete the key once the sorted set is empty', async () => {
+    await redis.zadd('emptied', 1, 'a', 2, 'b')
+    await redis.zpopmax('emptied')
+    expect(await redis.exists('emptied')).toBe(1)
+    await redis.zpopmax('emptied')
+    expect(await redis.exists('emptied')).toBe(0)
+  })
 })
