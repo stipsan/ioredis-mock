@@ -17,28 +17,21 @@ function getCountAndMatch(args) {
 
   let count = 10
   let matchPattern = null
-  const test = `${args[0]}${args[2]}`.toUpperCase()
 
-  if (test === 'UNDEFINEDUNDEFINED') {
-    return [count, matchPattern]
+  for (let i = 0; i < args.length; i += 2) {
+    const option = String(args[i]).toUpperCase()
+    const value = args[i + 1]
+    if (option === 'MATCH') {
+      matchPattern = pattern(String(value))
+    } else if (option === 'COUNT') {
+      count = parseInt(value, 10)
+      if (Number.isNaN(count)) {
+        throw new Error('count must be integer')
+      }
+    } else {
+      throw new Error(`Unknown option ${option}`)
+    }
   }
-  if (test === 'MATCHUNDEFINED') {
-    matchPattern = pattern(args[1])
-  } else if (test === 'COUNTUNDEFINED') {
-    count = parseInt(args[1], 10)
-  } else if (test === 'MATCHCOUNT') {
-    matchPattern = pattern(args[1])
-    count = parseInt(args[3], 10)
-  } else if (test.startsWith('MATCH') || test.startsWith('COUNT')) {
-    throw new Error('BAD Syntax')
-  } else {
-    throw new Error(`Uknown option ${args[0]}`)
-  }
-
-  if (Number.isNaN(count)) {
-    throw new Error('count must be integer')
-  }
-
   return [count, matchPattern]
 }
 

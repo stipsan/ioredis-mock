@@ -109,5 +109,49 @@ runTwinSuite('scan', command => {
           })
       }
     )
+
+    it('should support COUNT before MATCH and return matched keys', async () => {
+      await redis.set('foo0', 'x')
+      await redis.set('foo1', 'x')
+      await redis.set('foo2', 'x')
+      await redis.set('test0', 'x')
+      await redis.set('test1', 'x')
+
+      let cursor = '0'
+      const matched = []
+      do {
+        // eslint-disable-next-line no-await-in-loop
+        const [nextCursor, keys] = await redis[command](
+          cursor,
+          'COUNT',
+          1,
+          'MATCH',
+          'foo*'
+        )
+        cursor = convertBufferToString(nextCursor)
+        matched.push(...convertBufferToString(keys))
+      } while (cursor !== '0')
+
+      expect(sortBy(matched)).toEqual(['foo0', 'foo1', 'foo2'])
+    })
+
+    it('should support lowercase options in COUNT then MATCH order', async () => {
+      await redis.set('foo0', 'x')
+      await redis.set('test0', 'x')
+
+      const [cursor, keys] = await redis[command](
+        0,
+        'count',
+        10,
+        'match',
+        'foo*'
+      )
+      expect(convertBufferToString(cursor)).toBe('0')
+      expect(convertBufferToString(keys)).toEqual(['foo0'])
+    })
+
+    it('should fail if option value is missing', async () => {
+      await expect(redis[command](0, 'MATCH')).rejects.toThrow(Error)
+    })
   })
 })
