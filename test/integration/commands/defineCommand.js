@@ -36,6 +36,26 @@ describe('defineCommand', () => {
     redis.disconnect()
   })
 
+  // https://github.com/stipsan/ioredis-mock/issues/1043
+  it('should return null when the script returns nil', async () => {
+    const redis = new Redis()
+    await redis.defineCommand('nilCmd', { numberOfKeys: 0, lua: 'return nil' })
+
+    expect(await redis.nilCmd()).toBeNull()
+    redis.disconnect()
+  })
+
+  it('should return null when the script returns false', async () => {
+    const redis = new Redis()
+    await redis.defineCommand('falseCmd', {
+      numberOfKeys: 0,
+      lua: 'return false',
+    })
+
+    expect(await redis.falseCmd()).toBeNull()
+    redis.disconnect()
+  })
+
   it('should return a table/array for hgetall', async () => {
     const luaCode = `
         local rcall = redis.call

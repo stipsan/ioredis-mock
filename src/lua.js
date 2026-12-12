@@ -70,6 +70,12 @@ const isTopArray = L => () => {
 }
 
 const makeReturnValue = L => {
+  // Redis converts both a Lua nil and a Lua boolean false to a RESP2 null bulk
+  // reply, which clients receive as null.
+  // https://redis.io/docs/latest/develop/interact/programmability/lua-api/#lua-to-resp2-type-conversion
+  if (lua.lua_isnil(L, -1)) return null
+  if (lua.lua_isboolean(L, -1) && !lua.lua_toboolean(L, -1)) return null
+
   const isArray = isTopArray(L)()
 
   if (!isArray) {

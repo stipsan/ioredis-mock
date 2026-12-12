@@ -84,5 +84,20 @@ runTwinSuite('eval', (command, equals) => {
       )
       expect(retVal).toEqual(0)
     })
+
+    // https://github.com/stipsan/ioredis-mock/issues/1043
+    it('should return null when the script returns nil', async () => {
+      expect(await redis[command]('return nil', 0)).toBeNull()
+    })
+
+    it('should return null when the script returns false', async () => {
+      expect(await redis[command]('return false', 0)).toBeNull()
+    })
+
+    it('should return null when the script returns a missing key', async () => {
+      expect(
+        await redis[command]("return redis.call('GET', 'missing')", 0)
+      ).toBeNull()
+    })
   })
 })
