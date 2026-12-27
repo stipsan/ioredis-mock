@@ -1,7 +1,20 @@
 import { convertStringToBuffer } from '../commands-utils/convertStringToBuffer'
+import { type } from './index'
+
+const nonStringTypes = ['hash', 'list', 'set', 'zset']
 
 export function get(key) {
-  const value = this.data.has(key) ? this.data.get(key) : null
+  if (!this.data.has(key)) {
+    return null
+  }
+
+  if (nonStringTypes.includes(type.call(this, key))) {
+    throw new Error(
+      'WRONGTYPE Operation against a key holding the wrong kind of value'
+    )
+  }
+
+  const value = this.data.get(key)
 
   if (Buffer.isBuffer(value)) {
     return value.toString()
@@ -11,5 +24,6 @@ export function get(key) {
 }
 
 export function getBuffer(key) {
-  return this.data.has(key) ? convertStringToBuffer(this.data.get(key)) : null
+  const value = get.call(this, key)
+  return value === null ? null : convertStringToBuffer(this.data.get(key))
 }
